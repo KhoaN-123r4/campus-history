@@ -25,7 +25,7 @@ One of the earliest dated visual references identified so far appears in the Jul
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Repository photo of Centennial Library, showing how long it has been around, and also how it is True to itself https://digitalrepository.unm.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=2515&context=nma"
+  caption="Repository photo of Centennial Library, showing how long it has been around, and also how it is 'True to itself' (https://digitalrepository.unm.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=2515&context=nma)"
   image-path="csel-newspaper.png"
 %}
 
