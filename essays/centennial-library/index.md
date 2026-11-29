@@ -52,8 +52,6 @@ A floor plan dated May 23, 2011, provides a closer look at the planned computer-
   image-path="cswrscan-csel.png"
 %}
 
-Proposed computer-laboratory layout, May 23, 2011. UNM Department of Facility Planning Records.
-
 The addition of computer facilities represented an important development in accommodating students' changing academic needs. As computers became increasingly important to coursework, research, and accessing information, providing students with dedicated technology spaces helped support new ways of learning. The laboratory offered another resource within the university's academic environment, expanding what students could accomplish inside the building.
 
 This development also reflects a broader change in what a library could provide. Its purpose was no longer limited to preserving and distributing printed information. Technology created new opportunities for students to research, communicate, and complete their academic work, and the university's facilities had to keep up.
