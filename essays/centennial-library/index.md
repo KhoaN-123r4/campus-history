@@ -18,25 +18,21 @@ Whether it be downtime before classes or a place you need to study. Centennial L
 
 ## The Grand Opening
 
-The Centennial Science and Engineering Library (CSEL) at the University of New Mexico in Albuquerque has served students, faculty, and researchers in science, engineering, and mathematics since the mid-1980s. Its history reflects the changing role of academic libraries, from providing specialized books and printed journals to supporting computer-based learning, digital research, and interdisciplinary collaboration.
-Origins and early development, 1985–1996
-The library’s origins date to approximately 1985–1986. The University of New Mexico’s Department of Electrical and Computer Engineering reports that its new building was completed in 1986, with the library occupying part of the building’s two-story underground area. The department marked the building’s completion with a ribbon-cutting ceremony that used a laser. Although these records establish the library’s approximate beginnings, they do not provide an exact opening date.
+The history of a university building is often told through its construction, its architecture, and the people who designed it. Sometimes, however, the history of a building is found in the smaller details left behind: an old photograph, a collection of academic materials, or a document describing changes made decades later. Centennial Science and Engineering Library at the University of New Mexico is one such building. Although its history is not as extensively documented as that of many other campus buildings, the records that remain offer an interesting look into its development and changing purpose.
 
-During the 1990s, Centennial increasingly incorporated computers into its educational services. The university’s 1995–1996 annual report describes the development of an electronic classroom and improvements to the Electronic Information Access Center, supported by two grants from Intel Corporation. The report records that 1,115 students attended 129 library instruction sessions during the 1995–1996 academic year. Librarians helped students learn to locate and use information, while the library expanded its electronic research services.
+One of the earliest dated visual references identified so far appears in the July–August 1989 issue of New Mexico Architecture. Written by Van Dorn Hooker, the University's former architect, the article examines the development of UNM's campus throughout its first century. Among the photographs is an image dated 1986 showing Centennial Library in the foreground, with the Electrical and Computer Engineering Building behind it. The photograph also captures the restored Chemistry Building, originally constructed in 1916. Together, these buildings illustrate the different generations of architecture that make up the university's central campus.
 
-An especially revealing event occurred in 1996, when library staff placed a time capsule inside a wall during construction. The capsule contained paper documents describing library services, including information about contacting staff by email. According to UNM News reporter Karen Wentworth, Centennial was the first library on campus to begin using email. Staff deliberately preserved materials that were part of their everyday work, creating a record of a technological transition that seemed significant enough to commemorate.
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Repository photo of Centennial Library, showing how long it has been around, and also how it is True to itself https://digitalrepository.unm.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=2515&context=nma"
+  image-path="csel-newspaper.png"
+%}
 
-By the 2003–2005 academic years, Centennial had developed substantial research collections. The university’s catalog documented approximately 300,000 volumes of books and journals, 1.6 million microforms, and 1,800 current print journal subscriptions. Its Map and Geographic Information Center (MAGIC) held more than 200,000 maps, images, aerial photographs, and other geographic resources. The library’s two underground levels provided seating for more than 800 users. These figures illustrate the scale of the specialized resources available to the university community.
 
-On June 22, 2010, UNM librarians Martha Bedard and Johann van Reenen presented The e-research center: transforming a traditional science library at the International Association of Scientific and Technological University Libraries conference. Their presentation described a year-long planning process involving faculty, students, and library staff. They proposed developing an eResearch Center that would support scientific computing, data-intensive research, visualization, collaboration, and research-data management. The presentation is evidence of the library’s planned direction, rather than proof that every proposed feature was subsequently implemented.
+The library's academic identity can also be understood through the materials associated with its collections. UNM's digital repository preserves a collection of Nuclear Engineering Wall Charts originally held by Centennial Science and Engineering Library. Published in Nuclear Engineering International, these charts document nuclear reactor designs from different periods. Among them are diagrams of Calder Hall from 1956, Wylfa Magnox from 1965, and the AP600 pressurized water reactor from 1988.
 
-On May 5, 2012, a mechanical-room fan failure triggered the fire-suppression sprinklers, causing water to flow into the library’s lower level. Some maps in MAGIC were damaged, and 65 map cabinets were found wet or damp. University staff arranged for the affected maps to be inventoried and sent for freeze-drying and conservation processing.
-
-Later that year, construction crews renovating Centennial to accommodate a new Math Learning Lab uncovered the time capsule installed in 1996. Wentworth reported the discovery on December 12, 2012, connecting the library’s earlier adoption of email and computers with the continued evolution of its learning spaces.
-
-A more recent addition combined the library’s academic mission with student creativity. On September 7, 2023, UNM presented a hallway mural by Esther Elia, a recent graduate of its Master of Fine Arts program. Selected through an open call to UNM student artists, Elia’s design draws on Assyrian, New Mexican, and Iranian cultural influences. The project added a public work of art to the library’s lower level.
-
-Today, Centennial continues to provide collections in science, engineering, and mathematics, alongside maps, anatomical models, and reservable study rooms. Its history shows how a specialized university library has adapted to changing research technologies while continuing to support learning and discovery.
+These materials offer a glimpse into the specialized resources associated with Centennial. They reflect a library connected to the sciences and engineering, preserving technical information that supported research and education in these fields. Even without a complete account of its opening, the photographs and surviving collections help establish the academic environment surrounding the building.
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
@@ -51,11 +47,27 @@ Today, Centennial continues to provide collections in science, engineering, and 
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
-## What Changed
+## How it came to be
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+A building does not remain the same simply because its walls stay in place. As universities develop, the expectations placed on their facilities change. Centennial's history provides several examples of how the university approached those changing needs, particularly as technology and collaborative research became increasingly important.
 
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+One particularly revealing moment came in March 2009, when the library organized three student focus groups to help reimagine its southwest wing. Documented in a working paper by Christy Crowley, the groups included undergraduate and graduate students, primarily from science and engineering, but also from architecture, planning, and the humanities.
+
+The students were asked to consider what the library could become and what kinds of spaces would better support their academic experiences. Their suggestions went far beyond simply adding more computers or study tables. They imagined a more welcoming environment with flexible furniture, collaborative workspaces, multimedia computers, presentation areas, recreational spaces, and comfortable places to take a break. Some also suggested academic services such as statistics assistance, thesis advising, and software demonstrations. Sustainability and environmentally friendly design were other recurring interests.
+
+The report captures an interesting moment in the library's history. Students were not simply being asked how they used the existing space; they were being invited to imagine what it could become. Their ideas reflected a desire for a library that combined academic resources, technology, collaboration, and social interaction.
+
+That same year, Centennial also hosted an event that demonstrated its connection to emerging research practices. On September 18, 2009, the library hosted a lecture as part of UNM's e-Research Lecture Series. The event featured Malcolm Atkinson, an e-Science envoy, and David De Roure, a computer science professor from the University of Southampton. Their presentations focused on research data and strategies for helping researchers work with and share information. The event was hosted by Bill Michener, who was leading the National Science Foundation's DataONE project at UNM.
+
+Together, these two events show that Centennial was involved in conversations about more than traditional library collections. Its spaces were being considered for new forms of collaboration, digital work, and research.
+
+This interest in technology can also be seen in construction documentation from 2011. A building permit issued on May 9, 2011, identifies computer laboratory B146 in the basement of the Centennial Engineering Center on the west side of UNM's main campus. The permit lists the University of New Mexico as the owner, Klinger Constructors LLC as the contractor, and records a project valuation of $300,000.
+
+A second document, dated May 23, 2011, provides a floor plan of the proposed computer laboratory. The drawing identifies two computer-lab areas, a telecommunications room, and an electrical room, along with the placement of equipment and supporting electrical features. The plans suggest that developing the computer facilities required considerable attention to the infrastructure supporting the space, not just the computers themselves.
+
+A few years later, in July 2014, another university document examined the physical collections and space occupied by UNM's libraries. Prepared by Teresa Y. Neely and Steven J. Koch, the report identified Centennial Science and Engineering Library as one of four branch libraries on the university's main campus. It considered bookshelf capacity, occupied collection space, storage cabinets, and the space needed to maintain growing collections.
+
+Taken together, these records show several sides of Centennial's development. Students were imagining new ways to use the building, university researchers were gathering there to discuss emerging approaches to scholarship, computer facilities were being documented, and the library's physical collections remained part of broader university planning.
 
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
@@ -88,9 +100,23 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
 
 Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
-## Evidence
+## What is it now?
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
+Today, Centennial Library is more than its historical collections or the facilities described in decades-old documents. Its identity is shaped by the students who use it and the everyday experiences that take place inside.
+
+For many students, the library is simply a familiar part of being at UNM. It is somewhere to go when there is an hour between classes, a place to settle down with a laptop, or a convenient meeting point for a group project. Some arrive with a long list of assignments and spend hours working, while others come to meet friends, talk, or take a break from the rest of campus.
+
+Not every visit has to be about studying. Sometimes students just need somewhere to be. Between classes, deadlines, exams, and everything else that comes with university life, having a shared space to spend time can be just as important as having somewhere to complete an assignment.
+
+In this way, Centennial has become part of the everyday experience of students from different majors and backgrounds. A group gathered around a table might be preparing for a presentation, while another student works independently nearby. Someone else might simply be passing the time before their next lecture. Although their reasons for being there differ, they all contribute to the atmosphere of the building.
+
+There is an interesting connection between this present-day use and the ideas students expressed in the 2009 focus groups. More than a decade ago, students imagined a library that offered flexible study areas, comfortable places to gather, recreational spaces, and technology that supported collaboration. Those suggestions were proposals for the future, and the records do not establish that every idea was implemented. However, they demonstrate that students were already thinking about the library as something broader than a traditional place to find books.
+
+That perspective makes Centennial's history especially interesting. Its specialized scientific collections reflect its academic background, while the 2009 planning discussions and 2011 computer-laboratory documentation show how the university considered new possibilities for its spaces. Today, students continue to give the building purpose through the ways they study, collaborate, socialize, and spend time there.
+
+Perhaps the most meaningful part of Centennial's story is that it is still being written. Its past can be found in photographs, technical collections, planning documents, and construction records, but its present belongs to the students who walk through its doors. For some, it is where an assignment finally gets finished. For others, it is where a group project comes together, a friendship develops, or an hour between classes passes.
+
+What began as a specialized academic space has become part of the shared experience of attending the University of New Mexico. Its history is not only about the building itself, but also about the changing needs of the university and the generations of students who have made it their own.
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
@@ -110,9 +136,15 @@ Explain what the document says, what it does not say, and how it fits the story.
 End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- Blake, M. (2009, November 9). Program report: Exploiting and providing research data: Finding strategies to help researchers [Technical report]. UNM Digital Repository. 
+- Crowley, C. (2009, May 19). Centennial Science and Engineering Library planning focus groups for an e-Science Mall [Working paper]. UNM Digital Repository
+- Floor plan for computer lab B146 [Architectural drawing, sheet A3, RFI #1]. (2011, May 23). Department of Facility Planning Records (UNMA 028, Box 66). Center for Southwest Research & Special Collections, University of New Mexico, Albuquerque, NM.
+- Hooker, V. D. (1989, July–August). The building of the University of New Mexico: The first 100 years. New Mexico Architecture, 30(4), 9–11
+- Neely, T. Y., & Koch, S. J. (2014, July 25). A space assessment of the physical collections at the College of the University Libraries and Learning Sciences [Report]. College of University Libraries and Learning Sciences, University of New Mexico.
+- Nuclear Engineering International. (1956, October). Calder Hall [Nuclear engineering wall chart]. UNM Libraries Exhibition: Nuclear Engineering Wall Charts, New Mexico's Digital Collections. 
+- Nuclear Engineering International. (1965). Wylfa Magnox [Nuclear engineering wall chart]. UNM Libraries Exhibition: Nuclear Engineering Wall Charts, New Mexico's Digital Collections. 
+- Nuclear Engineering International. (1988, November). AP600 PWR [Nuclear engineering wall chart]. UNM Libraries Exhibition: Nuclear Engineering Wall Charts, New Mexico's Digital Collections.
+- 
 {% endcapture %}
 
 {% include typography/bibliography.html
