@@ -54,7 +54,12 @@ A floor plan dated May 23, 2011, provides a closer look at the planned computer-
 
 The addition of computer facilities represented an important development in accommodating students' changing academic needs. As computers became increasingly important to coursework, research, and accessing information, providing students with dedicated technology spaces helped support new ways of learning. The laboratory offered another resource within the university's academic environment, expanding what students could accomplish inside the building.
 
-This development also reflects a broader change in what a library could provide. Its purpose was no longer limited to preserving and distributing printed information. Technology created new opportunities for students to research, communicate, and complete their academic work, and the university's facilities had to keep up.
+{% include typography/aside.html
+  class="center"
+  text="This development also reflects a broader change in what a library could provide. Its purpose was no longer limited to preserving and distributing printed information."
+%}
+
+ Technology created new opportunities for students to research, communicate, and complete their academic work, and the university's facilities had to keep up.
 
 Centennial's development was therefore not just about maintaining a building. It was about adapting its spaces to remain useful to the students and academic programs it served.
 
@@ -89,6 +94,8 @@ These spaces help explain why the library remains an important part of everyday 
 This is where the idea of remaining true to itself becomes especially meaningful. Centennial's earlier identity was strongly connected to specialized science and engineering resources. Today, that connection to learning continues, but it takes on a different form. Alongside academic resources and technology, the building provides spaces for group work, independent study, communication, and everyday student experiences.
 
 For many students, the library is simply somewhere to go when there is an hour between classes. For others, it is where a difficult assignment finally gets finished, where a group project comes together, or where they spend much of their day. These moments may seem ordinary, but they are what make the building part of the shared university experience.
+
+Ending it off, I'd say that the draft really only matched up for the opening date, I say it's because of my story line but nothing I could find really had anything the AI-draft said.
 
 {% capture bibliography %}
 - Floor plan for computer lab B146 [Architectural drawing, sheet A3, RFI #1]. (2011, May 23). Department of Facility Planning Records (UNMA 028, Box 66). Center for Southwest Research & Special Collections, University of New Mexico, Albuquerque, NM.
