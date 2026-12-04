@@ -48,7 +48,7 @@ A floor plan dated May 23, 2011, provides a closer look at the planned computer-
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Floor plans of a Computer Lab being made in Centennial. It mostly implies how UNM is adapting to the increase of digital learning [Center of Southwest Research](https://econtent.unm.edu)"
+  caption="Floor plans of a Computer Lab being made in Centennial. It mostly implies how UNM is adapting to the increase of digital learning [Center of Southwest Research:  University of New Mexico Department of Facility Planning Records, Box #66 Folder:Centennial](https://econtent.unm.edu)"
   image-path="cswrscan-csel.png"
 %}
 
